@@ -1,5 +1,7 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import About from "./components/About";
+import Projects from "./components/Project";
 
 
 export default function App() {
@@ -8,6 +10,8 @@ export default function App() {
             <Navbar />
             <main>
                 <Hero />
+                <Projects/>
+                <About/>
 
             </main>
         </div>
