@@ -5,8 +5,8 @@ export const profile = {
   tagline: "I build fast, accessible web apps with React.",
   email: "mutegwavictor@gmail.com",
   socials: [
-    { label: "GitHub", url: "https://github.com/you" },
-    { label: "LinkedIn", url: "https://linkedin.com/in/you" },
+    { label: "GitHub", url: "https://github.com/mutegwavictor-png" },
+    { label: "instagram", url: "https://www.instagram.com/_its_irungu/" },
   ],
 };
 
